@@ -1,0 +1,10 @@
+/Chameleon-*.eep
+/Chameleon-*.hex
+/Chameleon-*.elf
+/Chameleon-*.map
+/Chameleon-*.bin
+/Chameleon-*.lss
+/Chameleon-*.sym
+/Bin/
+dfu-programmer
+dfu-programmer.exe

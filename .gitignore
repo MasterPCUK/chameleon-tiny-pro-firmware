@@ -1,0 +1,15 @@
+# AVR build artifacts
+*.o
+*.d
+*.lss
+*.map
+*.sym
+Firmware/Chameleon-Mini/Latest/
+
+# Card dumps / logs must never be committed
+*.mfd
+*.eml
+*.dump
+DUMP_TEST
+slot*.hex
+slot*.txt
